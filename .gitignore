@@ -1,0 +1,14 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Dependências e artefatos locais
+node_modules/
+.env
+*.log
+# Artefatos locais de verificação (não enviar ao repositório)
+tests/
