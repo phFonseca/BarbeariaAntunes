@@ -798,6 +798,11 @@ button {
 .service-photo-platinum {
   grid-column: 5 / span 4;
 }
+.service-photo-platinum img {
+  object-position: center top;
+  transform: scale(1.15);
+  transform-origin: center top;
+}
 .service-photo-highlights {
   grid-column: 9 / span 4;
 }
