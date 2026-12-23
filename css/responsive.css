@@ -403,6 +403,9 @@
   .service-photo-cut img {
     height: 190px;
   }
+  .service-photo-platinum img {
+    transform: scale(1.4);
+  }
 }
 @media (max-width: 620px) {
   .service-gallery {

@@ -800,7 +800,7 @@ button {
 }
 .service-photo-platinum img {
   object-position: center top;
-  transform: scale(1.15);
+  transform: scale(1.2);
   transform-origin: center top;
 }
 .service-photo-highlights {
