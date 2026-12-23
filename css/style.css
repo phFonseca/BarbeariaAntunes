@@ -177,8 +177,12 @@ button {
 }
 .hero h1 {
   margin: 18px 0 13px -7px;
-  font: 600 clamp(100px, 18.4vw, 250px)/0.76 var(--display);
-  letter-spacing: -0.055em;
+  font: 600 clamp(82px, 13vw, 180px)/0.79 var(--display);
+  letter-spacing: -0.045em;
+}
+.hero h1 > span {
+  display: block;
+  white-space: nowrap;
 }
 .hero-period {
   color: var(--gold);
@@ -855,12 +859,4 @@ button {
   color: #342d26;
   font-size: 10px;
   font-weight: 600;
-}
-.footer-links {
-  display: grid;
-  gap: 6px;
-}
-.footer-links a {
-  color: #d3cbc1;
-  font-size: 9px;
 }

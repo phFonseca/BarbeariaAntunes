@@ -7,7 +7,7 @@
     gap: 34px;
   }
   .hero h1 {
-    font-size: clamp(100px, 18vw, 205px);
+    font-size: clamp(82px, 13vw, 145px);
   }
   .service-columns {
     gap: 38px 35px;
@@ -101,7 +101,7 @@
   }
   .hero h1 {
     margin-left: -3px;
-    font-size: clamp(104px, 20vw, 165px);
+    font-size: clamp(68px, 12.5vw, 110px);
   }
   .hero-bottom {
     width: min(540px, 92%);
@@ -155,8 +155,8 @@
   }
   .hero h1 {
     margin: 21px 0 20px -3px;
-    font-size: clamp(91px, 23vw, 142px);
-    letter-spacing: -0.06em;
+    font-size: clamp(50px, 17vw, 66px);
+    letter-spacing: -0.045em;
   }
   .hero-bottom {
     width: 100%;
@@ -317,7 +317,7 @@
     --gutter: 19px;
   }
   .hero h1 {
-    font-size: 88px;
+    font-size: clamp(49px, 16.5vw, 53px);
   }
   .hero-topline {
     letter-spacing: 0.11em;
@@ -376,9 +376,6 @@
   }
   .opening-hours {
     margin-top: 25px;
-  }
-  .footer-links {
-    gap: 8px;
   }
 }
 @media (max-width: 820px) {

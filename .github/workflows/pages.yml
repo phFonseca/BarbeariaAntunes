@@ -33,6 +33,7 @@ jobs:
           cp index.html _site/
           cp -R css js _site/
           cp -R assets _site/
+          cp robots.txt sitemap.xml _site/
           touch _site/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4

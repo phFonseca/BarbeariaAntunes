@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#171717"/>
+  <circle cx="900" cy="315" r="255" fill="none" stroke="#C49A61" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="900" cy="315" r="195" fill="none" stroke="#C49A61" stroke-opacity=".16" stroke-width="1"/>
+  <path d="M0 490H1200" stroke="#C49A61" stroke-opacity=".55"/>
+  <path d="M860 0V630" stroke="#C49A61" stroke-opacity=".28"/>
+  <text x="72" y="105" font-family="Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="5" fill="#C49A61">BARBEARIA · PLANALTO</text>
+  <text x="66" y="330" font-family="Arial Narrow,Arial,sans-serif" font-size="180" font-weight="700" letter-spacing="-7" fill="#F2EEE8">ANTUNES<tspan fill="#C49A61">.</tspan></text>
+  <text x="76" y="405" font-family="Arial,sans-serif" font-size="22" letter-spacing="3" fill="#F2EEE8">BELO HORIZONTE · MINAS GERAIS</text>
+  <text x="890" y="385" font-family="Arial Narrow,Arial,sans-serif" font-size="300" font-weight="700" letter-spacing="-40" fill="#C49A61" fill-opacity=".12">BA</text>
+  <text x="74" y="558" font-family="Arial,sans-serif" font-size="16" letter-spacing="4" fill="#C49A61">CORTE · BARBA · CUIDADOS PESSOAIS</text>
+</svg>

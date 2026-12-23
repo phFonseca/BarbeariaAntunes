@@ -4,35 +4,43 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#171717" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta
       name="description"
-      content="Barbearia Antunes no Planalto, em Belo Horizonte. Consulte serviços, endereço, telefone e e-mail."
+      content="Barbearia masculina no Planalto, em Belo Horizonte. Consulte cortes masculinos, barba, tratamentos capilares, horários e contato da Barbearia Antunes."
     />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="Barbearia Antunes" />
     <meta
       property="og:title"
-      content="Barbearia Antunes — Planalto, Belo Horizonte"
+      content="Barbearia Antunes | Corte masculino e barba no Planalto, BH"
     />
     <meta
       property="og:description"
-      content="Serviços de corte, barba e tratamentos no bairro Planalto, em Belo Horizonte."
+      content="Corte masculino, barba e tratamentos capilares na Barbearia Antunes, no Planalto, em Belo Horizonte. Veja serviços, horários e contato."
     />
     <meta
       property="og:url"
       content="https://phfonseca.github.io/BarbeariaAntunes/"
     />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://phfonseca.github.io/BarbeariaAntunes/assets/og-barbearia-antunes.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Arte tipográfica da Barbearia Antunes no Planalto, Belo Horizonte" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Barbearia Antunes | Planalto, Belo Horizonte" />
+    <meta name="twitter:description" content="Corte masculino, barba e tratamentos capilares no Planalto, em Belo Horizonte." />
+    <meta name="twitter:image" content="https://phfonseca.github.io/BarbeariaAntunes/assets/og-barbearia-antunes.png" />
+    <meta name="twitter:image:alt" content="Arte tipográfica da Barbearia Antunes no Planalto, Belo Horizonte" />
     <link
       rel="canonical"
       href="https://phfonseca.github.io/BarbeariaAntunes/"
     />
-    <title>Barbearia Antunes — Planalto, Belo Horizonte</title>
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 fill=%22%23171717%22/%3E%3Ctext x=%2232%22 y=%2248%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2245%22 fill=%22%23C49A61%22%3EA%3C/text%3E%3C/svg%3E"
-    />
+    <title>Barbearia Antunes | Corte Masculino e Barba no Planalto, BH</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -45,11 +53,13 @@
       {
         "@context": "https://schema.org",
         "@type": "BarberShop",
+        "@id": "https://phfonseca.github.io/BarbeariaAntunes/#barbearia",
         "name": "Barbearia Antunes",
         "url": "https://phfonseca.github.io/BarbeariaAntunes/",
         "email": "barbeariaantuness@gmail.com",
         "telephone": "+55 31 97573-2403",
-        "sameAs": ["https://www.instagram.com/barbeariaantuness/"],
+        "sameAs": ["https://www.instagram.com/barbearia_antuness/"],
+        "areaServed": "Planalto, Belo Horizonte, MG",
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
@@ -66,11 +76,30 @@
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Rua dos Salesianos, 637, Planalto",
+          "streetAddress": "Rua dos Salesianos, 637",
           "addressLocality": "Belo Horizonte",
           "addressRegion": "MG",
           "postalCode": "31730-730",
           "addressCountry": "BR"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços da Barbearia Antunes",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte" }, "price": "35.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte & Sobrancelha" }, "price": "40.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte & Barba" }, "price": "50.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte & Barba & Sobrancelha" }, "price": "55.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Barba" }, "price": "25.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sobrancelha" }, "price": "10.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Depilação nariz" }, "price": "15.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Limpeza de nariz" }, "price": "10.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pigmentação & Corte" }, "price": "50.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Botox & Corte" }, "price": "60.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Relaxamento & Corte" }, "price": "50.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Platinado" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": "100.00", "priceCurrency": "BRL" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reflexo" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": "100.00", "priceCurrency": "BRL" } }
+          ]
         }
       }
     </script>
@@ -99,7 +128,7 @@
           aria-label="Navegação principal"
         >
           <a href="#sobre">A casa</a><a href="#servicos">Serviços</a
-          ><a href="#trabalhos">Índice</a><a href="#visite">Onde estamos</a
+          ><a href="#trabalhos">Galeria de serviços</a><a href="#visite">Localização</a
           ><a class="nav-contact" href="#contato"
             >Contato <span aria-hidden="true">↗</span></a
           >
@@ -120,10 +149,10 @@
           <p class="eyebrow">
             <span class="eyebrow-line"></span> BARBEARIA · PLANALTO
           </p>
-          <h1 id="hero-title">ANTUNES<span class="hero-period">.</span></h1>
+          <h1 id="hero-title"><span>SEU ESTILO,</span><span>DO SEU JEITO<span class="hero-period">.</span></span></h1>
           <div class="hero-bottom">
             <p class="hero-description">
-              Corte, barba e cuidado pessoal<br />na Rua dos Salesianos, 637.
+              Na Barbearia Antunes, cada detalhe faz parte do resultado. Cortes masculinos, barba e cuidados pessoais com técnica, personalidade e atenção ao que combina com você.
             </p>
             <a class="hero-link" href="#servicos"
               ><span>01</span> VER SERVIÇOS <b aria-hidden="true">↘</b></a
@@ -131,7 +160,7 @@
           </div>
         </div>
         <div class="hero-side-note" aria-hidden="true">
-          RUA DOS SALESIANOS — PLANALTO — BH
+          CORTE · BARBA · CUIDADO
         </div>
         <div class="hero-index" aria-hidden="true">
           <span>01</span><i></i> BARBEARIA ANTUNES
@@ -153,9 +182,10 @@
               Uma barbearia<br />em <em>Belo Horizonte.</em>
             </h2>
             <p>
-              A Barbearia Antunes está no bairro Planalto e reúne serviços de
-              corte, barba e tratamentos. Consulte a lista e fale diretamente
-              com a barbearia para confirmar o atendimento.
+              A Barbearia Antunes é uma barbearia masculina no Planalto, em Belo
+              Horizonte. A lista reúne corte masculino, barba e tratamentos
+              capilares; consulte os valores e confirme a disponibilidade
+              diretamente com a barbearia.
             </p>
             <a class="inline-link" href="#visite"
               >VER ENDEREÇO <span aria-hidden="true">↗</span></a
@@ -184,12 +214,14 @@
               </h2>
             </div>
             <p class="service-intro">
-              Valores informados pela Barbearia Antunes. Confirme
-              disponibilidade diretamente com a equipe.
+              Barbearia masculina no Planalto, em Belo Horizonte, com corte,
+              barba, botox capilar, platinado e reflexo. Consulte os valores e
+              confirme a disponibilidade.
             </p>
           </div>
           <div
             class="service-columns"
+            role="region"
             aria-label="Lista de serviços, preços e durações"
           >
             <section class="service-group" aria-labelledby="cuts-title">
@@ -304,7 +336,7 @@
               tipo de cuidado.
             </p>
           </div>
-          <div class="service-gallery" aria-label="Imagens conceituais de serviços">
+          <div class="service-gallery" role="group" aria-label="Imagens conceituais de serviços">
             <figure class="service-photo service-photo-cut">
               <img src="assets/services/corte.jpg" alt="Imagem conceitual: barbeiro trabalhando no corte de cabelo masculino" width="1100" height="733" loading="lazy" decoding="async" />
               <figcaption><span>01 / CORTE</span></figcaption>
@@ -326,7 +358,7 @@
               <figcaption><span>05 / PIGMENTAÇÃO</span></figcaption>
             </figure>
             <figure class="service-photo service-photo-treatment">
-              <img src="assets/services/tratamento.jpg" alt="Imagem conceitual: aplicação de tratamento para alisar e cuidar do cabelo" width="1100" height="733" loading="lazy" decoding="async" />
+              <img src="assets/services/tratamento.jpg" alt="Imagem conceitual: barbeiro finalizando cabelo masculino com secador" width="1100" height="733" loading="lazy" decoding="async" />
               <figcaption><span>06 / BOTOX &amp; RELAXAMENTO</span></figcaption>
             </figure>
             <figure class="service-photo service-photo-platinum">
@@ -362,8 +394,8 @@
                 31730-730, Brasil
               </address>
             </div>
-            <div class="opening-hours" aria-label="Horário de funcionamento">
-              <h3>HORÁRIO DE FUNCIONAMENTO</h3>
+            <div class="opening-hours" aria-labelledby="hours-title">
+              <h3 id="hours-title">HORÁRIO DE FUNCIONAMENTO</h3>
               <dl>
                 <div>
                   <dt>TERÇA-FEIRA</dt>
@@ -425,8 +457,8 @@
             <h2 id="contact-title">Fale com<br />a Antunes<span>.</span></h2>
           </div>
           <div class="contact-details">
-            <a class="contact-line" href="https://www.instagram.com/barbeariaantuness/" target="_blank" rel="noopener noreferrer"
-              ><span>INSTAGRAM</span><strong>@barbeariaantuness</strong
+            <a class="contact-line" href="https://www.instagram.com/barbearia_antuness/" target="_blank" rel="noopener noreferrer"
+              ><span>INSTAGRAM</span><strong>@barbearia_antuness</strong
               ><b aria-hidden="true">↗</b></a
             ><a
               class="contact-line"
@@ -436,7 +468,7 @@
               ><span>WHATSAPP</span><strong>Conversar pelo WhatsApp</strong
               ><b aria-hidden="true">↗</b></a
             ><a class="contact-line" href="tel:+5531975732403"
-              ><span>TELEFONE</span><strong>+55 31 97573-2403</strong
+              ><span>TELEFONE</span><strong>+55 31 97573‑2403</strong
               ><b aria-hidden="true">↗</b></a
             ><a class="contact-line" href="mailto:barbeariaantuness@gmail.com"
               ><span>E-MAIL</span><strong>barbeariaantuness@gmail.com</strong
@@ -458,12 +490,6 @@
         <p class="footer-place">
           RUA DOS SALESIANOS, 637<br />PLANALTO · BELO HORIZONTE, MG
         </p>
-        <div class="footer-links">
-          <a href="tel:+5531975732403">+55 31 97573-2403</a
-          ><a href="mailto:barbeariaantuness@gmail.com"
-            >barbeariaantuness@gmail.com</a
-          ><a href="https://www.instagram.com/barbeariaantuness/" target="_blank" rel="noopener noreferrer">@barbeariaantuness</a>
-        </div>
         <a class="back-top" href="#topo"><span>RETORNAR AO TOPO</span> ↑</a>
       </div>
       <div class="container footer-bottom">
